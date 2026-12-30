@@ -45,4 +45,6 @@ Only three inputs are used, so location, house quality and age are ignored.
 | R^2 | 0.658 |
 | R^2 (5-fold cross-validation) | 0.606 |
 
-Coefficients: each extra square foot adds about 94.66 to the price and each extra bathroom about 30,178. Each extra bedroom lowers it by
+Coefficients: each extra square foot adds about 94.66 to the price and each extra bathroom about 30,178. Each extra bedroom lowers it by about 23,244 when area and bathrooms stay the same, likely because the same space is split into smaller rooms.
+
+![Actual vs predicted prices](actual_vs_predicted(3).png)
